@@ -361,3 +361,8 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# YMH219-Chatbot: yerel ayarlar (API anahtarı içerebilir) - GİT'e YÜKLEMEYİN
+appsettings.json
+appsettings.*.local.json
+*.secrets.json
